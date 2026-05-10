@@ -1,0 +1,10 @@
+[
+  {
+    "skill": "Python",
+    "question": "Explain decorators in Python."
+  },
+  {
+    "skill": "SQL",
+    "question": "Explain joins in SQL."
+  }
+]
